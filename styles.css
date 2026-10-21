@@ -48,6 +48,7 @@ dd { margin: 0; }
 .policy-section > div { max-width: 760px; }
 h2 { font-size: 21px; line-height: 1.5; letter-spacing: -.55px; font-weight: 600; margin-bottom: 16px; }
 .policy-section p { font-size: 15px; line-height: 2; color: #cad3cd; margin-bottom: 0; }
+.policy-section p + p { margin-top: 16px; }
 .policy-section .small { font-size: 13px; color: var(--muted); margin-top: 18px; }
 .text-link { display: inline-block; margin-top: 14px; color: var(--accent); }
 .email { overflow-wrap: anywhere; word-break: break-all; }
@@ -68,6 +69,9 @@ h2 { font-size: 21px; line-height: 1.5; letter-spacing: -.55px; font-weight: 600
 .contact-card h2 { margin-bottom: 8px; }
 .contact-card .email { color: var(--accent); font-size: 18px; }
 .contact-card p:last-child { margin: 18px 0 0; font-size: 13px; color: var(--muted); line-height: 1.8; }
+.support-privacy { max-width: 850px; margin-top: 20px; font-size: 13px; color: var(--muted); }
+.support-privacy p { margin-bottom: 12px; }
+.support-privacy a { color: var(--accent); }
 .help-section { margin-top: 56px; }
 .section-heading { display: flex; gap: 24px; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 18px; }
 .section-heading h2 { margin: 0; }
